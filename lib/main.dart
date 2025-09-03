@@ -47,7 +47,7 @@ class HospitalDashboardApp extends StatelessWidget {
             seedColor: const Color(0xFF00BCD4),
             brightness: Brightness.dark,
           ),
-          cardTheme: CardTheme(
+          cardTheme: CardThemeData(
             elevation: 8,
             shadowColor: Colors.black.withOpacity(0.3),
             shape: RoundedRectangleBorder(
